@@ -51,6 +51,12 @@ Investigated a successful password reset detected by Wazuh, analyzed Windows Sec
 - Network troubleshooting
 - Technical documentation
 
+## Screenshots of Wazuh Dashboard
+
+<img width="958" height="498" alt="image" src="https://github.com/user-attachments/assets/fbcc46b8-febb-4841-9663-4bae819e5b1f" />
+<img width="954" height="254" alt="image" src="https://github.com/user-attachments/assets/8efa527a-c446-4779-9348-0bd82ed75ffe" />
+
 ## Disclaimer
 
 All security testing is performed within a personally controlled lab environment for educational and professional development purposes.
+
